@@ -32,13 +32,11 @@ These screenshots show the AnoCore and ANOMEME interface running inside Counter-
 
 These CS2 captures show AnoCasino test builds from October 2026, developed separately from `main`. The game selection varies by build. All balances are virtual, with no real-money deposits or payouts.
 
-| Arcade lobby | Biggest Boy |
-| --- | --- |
-| [![Six game covers and balance controls in the Ano Arcade lobby](docs/images/casino-lobby-ingame.webp)](docs/images/casino-lobby-ingame.webp) | [![Biggest Boy with five reels, three rows and a free spins counter](docs/images/casino-biggest-boy-ingame.webp)](docs/images/casino-biggest-boy-ingame.webp) |
-| **Blackjack** | **Texas Hold’em** |
-| [![Blackjack round result with a dealer total of 18 and stake controls](docs/images/casino-blackjack-ingame.webp)](docs/images/casino-blackjack-ingame.webp) | [![Six-seat poker table showing the flop, pot and player’s two cards](docs/images/casino-poker-ingame.webp)](docs/images/casino-poker-ingame.webp) |
+| Arcade lobby | Biggest Boy | Texas Hold’em |
+| --- | --- | --- |
+| [![Six game covers and balance controls in the Ano Arcade lobby](docs/images/casino-lobby-ingame.webp)](docs/images/casino-lobby-ingame.webp) | [![Biggest Boy with five reels, three rows and a free spins counter](docs/images/casino-biggest-boy-ingame.webp)](docs/images/casino-biggest-boy-ingame.webp) | [![Six-seat poker table showing the flop, pot and player’s two cards](docs/images/casino-poker-ingame.webp)](docs/images/casino-poker-ingame.webp) |
 
-Select an image to view it at full size. In these early builds, the blackjack cards appear blank and the rightmost poker seat is partly cut off.
+Select an image to view it at full size. The rightmost poker seat is partly cut off in this early build.
 
 ## What can you do with it?
 
